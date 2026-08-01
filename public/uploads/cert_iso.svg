@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <circle cx="60" cy="60" r="54" fill="none" stroke="#D4AF37" stroke-width="4"/>
+  <circle cx="60" cy="60" r="46" fill="#0F3822"/>
+  <text x="60" y="55" font-family="'Inter', sans-serif" font-size="14" font-weight="bold" fill="#D4AF37" text-anchor="middle">ISO 22000</text>
+  <text x="60" y="75" font-family="'Inter', sans-serif" font-size="8" font-weight="bold" fill="#FFFFFF" text-anchor="middle" letter-spacing="1">FOOD SAFETY</text>
+  <text x="60" y="88" font-family="'Inter', sans-serif" font-size="6" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.5">MANAGEMENT SYSTEM</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <circle cx="60" cy="60" r="54" fill="none" stroke="#D4AF37" stroke-width="4"/>
+  <circle cx="60" cy="60" r="46" fill="#0F3822"/>
+  <path d="M40 50 C40 35, 80 35, 80 50 C80 65, 40 65, 40 80" fill="none" stroke="#D4AF37" stroke-width="3" stroke-linecap="round"/>
+  <text x="60" y="55" font-family="'Inter', sans-serif" font-size="12" font-weight="bold" fill="#D4AF37" text-anchor="middle">حلال</text>
+  <text x="60" y="78" font-family="'Inter', sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" letter-spacing="1">HALAL</text>
+  <text x="60" y="90" font-family="'Inter', sans-serif" font-size="6" fill="#D4AF37" text-anchor="middle" letter-spacing="0.5">COMPLIANT</text>
+</svg>

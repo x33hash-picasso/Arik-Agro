@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <path d="M60 12 L100 28 L100 68 C100 92 84 108 60 114 C36 108 20 92 20 68 L20 28 Z" fill="#0F3822" stroke="#D4AF37" stroke-width="4"/>
+  <text x="60" y="55" font-family="'Inter', sans-serif" font-size="16" font-weight="bold" fill="#D4AF37" text-anchor="middle">HACCP</text>
+  <text x="60" y="75" font-family="'Inter', sans-serif" font-size="9" font-weight="bold" fill="#FFFFFF" text-anchor="middle" letter-spacing="1">CERTIFIED</text>
+  <path d="M45 88 L55 98 L75 78" fill="none" stroke="#D4AF37" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,859 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arik Agro | Admin CMS Dashboard</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" type="image/png" href="/images/logo.png">
+  <link rel="stylesheet" href="/css/admin.css">
+</head>
+<body>
+
+  <!-- -------------------------------------------------------------
+       Sidebar Navigation
+       ------------------------------------------------------------- -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-brand">
+      <img src="/images/logo.png" alt="Arik Agro Logo">
+      <span>Arik Agro CMS</span>
+    </div>
+    
+    <nav class="sidebar-menu">
+      <div class="menu-item active" data-pane="pane-overview">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v4a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v4a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v4a2 2 0 01-2 2H6a2 2 0 01-2-2v-4zM14 16a2 2 0 012-2h2a2 2 0 012 2v4a2 2 0 01-2 2h-2a2 2 0 01-2-2v-4z"/></svg>
+        <span>Overview</span>
+      </div>
+      <div class="menu-item" data-pane="pane-slider">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+        <span>Hero Slider Manager</span>
+      </div>
+      <div class="menu-item" data-pane="pane-about">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 4a2 2 0 00-2-2v3a2 2 0 002 2zM9 9h6m-6 4h6m-6 4h3"/></svg>
+        <span>About Arik Agro</span>
+      </div>
+      <div class="menu-item" data-pane="pane-purenutrilock">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+        <span>Purenutrilock™ Technology</span>
+      </div>
+      <div class="menu-item" data-pane="pane-badges">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>
+        <span>Homepage Badges Bar</span>
+      </div>
+      <div class="menu-item" data-pane="pane-products" id="menu-item-products">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>
+        <span>Products & Categories</span>
+      </div>
+      <div class="menu-item" data-pane="pane-process">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+        <span>Process Timeline</span>
+      </div>
+      <div class="menu-item" data-pane="pane-certs">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg>
+        <span>Certifications</span>
+      </div>
+      <div class="menu-item" data-pane="pane-media">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 19a2 2 0 01-2-2V7a2 2 0 012-2h4l2 2h4a2 2 0 012 2v1M5 19h14a2 2 0 002-2v-5a2 2 0 00-2-2H9l-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+        <span>Media Library</span>
+      </div>
+      <div class="menu-item" data-pane="pane-inquiries" id="menu-item-inquiries">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L22 8m-2 11h-14a2 2 0 01-2-2v-10a2 2 0 012-2h14a2 2 0 012 2v10a2 2 0 01-2 2z"/></svg>
+        <span>Quote & Inquiries</span>
+      </div>
+      <div class="menu-item" data-pane="pane-contacts">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+        <span>Contact Details</span>
+      </div>
+      <div class="menu-item" data-pane="pane-settings">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><circle cx="12" cy="12" r="3"/></svg>
+        <span>Change Password</span>
+      </div>
+    </nav>
+    
+    <div class="sidebar-footer">
+      <div class="user-info">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" style="width:16px;"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg>
+        <span>Logged in as: admin</span>
+      </div>
+      <button class="logout-btn" id="logout-button">Log Out</button>
+    </div>
+  </aside>
+
+  <!-- -------------------------------------------------------------
+       Main Area Wrapper
+       ------------------------------------------------------------- -->
+  <main class="main-content">
+    <header class="topbar">
+      <button class="hamburger" id="hamburger">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+      <div>
+        <span style="font-weight: 500; font-size: 0.9rem; color: var(--color-text-light);">Arik Agro Administration Control Center</span>
+      </div>
+      <div class="topbar-right">
+        <a href="/" target="_blank" class="btn btn-secondary btn-sm">View Website &rarr;</a>
+      </div>
+    </header>
+
+    <!-- Global alert system notifications -->
+    <div style="padding: 1.5rem 2rem 0;">
+      <div class="alert alert-success" id="global-alert-success">Operation succeeded!</div>
+      <div class="alert alert-error" id="global-alert-error">Operation failed!</div>
+    </div>
+
+    <!-- -------------------------------------------------------------
+         Pane 1: Overview Dashboard
+         ------------------------------------------------------------- -->
+    <section class="content-pane active" id="pane-overview">
+      <h1>Dashboard Overview</h1>
+      <p class="pane-desc">Snapshot of site metrics and active contact inquiries.</p>
+      
+      <div class="grid-3" style="margin-bottom: 2rem;">
+        <div class="sum-card">
+          <div class="sum-card-info">
+            <h3>Products</h3>
+            <p id="over-total-products">0</p>
+          </div>
+          <div class="sum-card-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>
+          </div>
+        </div>
+        
+        <div class="sum-card">
+          <div class="sum-card-info">
+            <h3>New Inquiries</h3>
+            <p id="over-new-inquiries" style="color: #2563EB;">0</p>
+          </div>
+          <div class="sum-card-icon" style="background-color: rgba(37, 99, 235, 0.1); color: #2563EB;">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L22 8m-2 11h-14a2 2 0 01-2-2v-10a2 2 0 012-2h14a2 2 0 012 2v10a2 2 0 01-2 2z"/></svg>
+          </div>
+        </div>
+
+        <div class="sum-card">
+          <div class="sum-card-info">
+            <h3>Slider Banners</h3>
+            <p id="over-total-slides">0</p>
+          </div>
+          <div class="sum-card-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2 class="card-title">Recent Inquiries</h2>
+        <div class="table-container">
+          <table>
+            <thead>
+              <tr>
+                <th>Date</th>
+                <th>Name</th>
+                <th>Company</th>
+                <th>Product Interest</th>
+                <th>Type</th>
+                <th>Status</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="overview-inquiries-table">
+              <!-- Dynamically populated rows -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- -------------------------------------------------------------
+         Pane 2: Hero Slider Manager
+         ------------------------------------------------------------- -->
+    <section class="content-pane" id="pane-slider">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+        <div>
+          <h1>Hero Slider Manager</h1>
+          <p class="pane-desc" style="margin-bottom: 0;">Add, update, or remove homepage slide contents.</p>
+        </div>
+        <button class="btn btn-primary" id="btn-add-slide">Add New Slide</button>
+      </div>
+
+      <div class="item-list-grid" id="slider-list-container">
+        <!-- Dyn contents -->
+      </div>
+    </section>
+
+    <!-- -------------------------------------------------------------
+         Pane 3: About & Stats Manager
+         ------------------------------------------------------------- -->
+    <section class="content-pane" id="pane-about">
+      <h1>About Us & Stats Manager</h1>
+      <p class="pane-desc">Edit about description details and stats counts.</p>
+
+      <form id="about-stats-form" class="card">
+        <div class="form-group">
+          <label for="about-title">Section Title</label>
+          <input type="text" id="about-title" name="about_title" class="form-control" required>
+        </div>
+        <div class="form-group">
+          <label for="about-subtitle">Section Highlight Subtitle</label>
+          <input type="text" id="about-subtitle" name="about_subtitle" class="form-control" required>
+        </div>
+        <div class="form-group">
+          <label for="about-text-1">Main Paragraph Paragraph</label>
+          <textarea id="about-text-1" name="about_text_1" class="form-control" rows="4" required></textarea>
+        </div>
+        <div class="form-group">
+          <label for="about-text-2">Detailed Paragraph Paragraph</label>
+          <textarea id="about-text-2" name="about_text_2" class="form-control" rows="4" required></textarea>
+        </div>
+
+        <h3 class="card-title" style="margin-top: 2rem;">About Slider Pictures</h3>
+        <div class="grid-2" style="margin-bottom: 2rem;">
+          <div class="card" style="padding: 1rem; border: 1px dashed var(--color-border);">
+            <div class="form-group">
+              <label for="about-img1-file">Slider Image 1 (Facility/Processing)</label>
+              <input type="file" id="about-img1-file" name="about_image_1" class="form-control" accept="image/*">
+              <div class="image-preview-container" style="margin-top: 1rem;">
+                <img id="about-img1-preview" src="/uploads/facility.jpg" alt="Preview Image 1" style="max-height: 100px; border-radius: 4px; display: block; border: 1px solid var(--color-border);">
+              </div>
+            </div>
+          </div>
+          
+          <div class="card" style="padding: 1rem; border: 1px dashed var(--color-border);">
+            <div class="form-group">
+              <label for="about-img2-file">Slider Image 2 (Sourcing/Farms)</label>
+              <input type="file" id="about-img2-file" name="about_image_2" class="form-control" accept="image/*">
+              <div class="image-preview-container" style="margin-top: 1rem;">
+                <img id="about-img2-preview" src="/uploads/facility2.jpg" alt="Preview Image 2" style="max-height: 100px; border-radius: 4px; display: block; border: 1px solid var(--color-border);">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="card-title">Counter Metrics Stats</h3>
+        
+        <div class="grid-2">
+          <div class="card" style="padding: 1rem;">
+            <div class="form-group">
+              <label for="stat-exp-number">Experience Number (e.g. 10+)</label>
+              <input type="text" id="stat-exp-number" name="stat_exp_num" class="form-control" required>
+            </div>
+            <div class="form-group">
+              <label for="stat-exp-label">Experience Label</label>
+              <input type="text" id="stat-exp-label" name="stat_exp_label" class="form-control" required>
+            </div>
+          </div>
+          
+          <div class="card" style="padding: 1rem;">
+            <div class="form-group">
+              <label for="stat-countries-number">Countries Number (e.g. 50+)</label>
+              <input type="text" id="stat-countries-number" name="stat_countries_num" class="form-control" required>
+            </div>
+            <div class="form-group">
+              <label for="stat-countries-label">Countries Label</label>
+              <input type="text" id="stat-countries-label" name="stat_countries_label" class="form-control" required>
+            </div>
+          </div>
+          
+          <div class="card" style="padding: 1rem;">
+            <div class="form-group">
+              <label for="stat-products-number">Products Number (e.g. 500+)</label>
+              <input type="text" id="stat-products-number" name="stat_products_num" class="form-control" required>
+            </div>
+            <div class="form-group">
+              <label for="stat-products-label">Products Label</label>
+              <input type="text" id="stat-products-label" name="stat_products_label" class="form-control" required>
+            </div>
+          </div>
+          
+          <div class="card" style="padding: 1rem;">
+            <div class="form-group">
+              <label for="stat-clients-number">Clients Number (e.g. 1000+)</label>
+              <input type="text" id="stat-clients-number" name="stat_clients_num" class="form-control" required>
+            </div>
+            <div class="form-group">
+              <label for="stat-clients-label">Clients Label</label>
+              <input type="text" id="stat-clients-label" name="stat_clients_label" class="form-control" required>
+            </div>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="margin-top: 1rem;">Save All Changes</button>
+      </form>
+    </section>
+
+    <!-- -------------------------------------------------------------
+         Pane 3.1: Purenutrilock™ Technology Manager
+         ------------------------------------------------------------- -->
+    <section class="content-pane" id="pane-purenutrilock">
+      <h1>Purenutrilock™ Technology Manager</h1>
+      <p class="pane-desc">Manage Purenutrilock™ Technology section text, picture, and key feature highlights.</p>
+
+      <form id="purenutrilock-form" class="card">
+        <div class="form-group">
+          <label for="pnl-title">Section Main Title</label>
+          <input type="text" id="pnl-title" name="purenutrilock_title" class="form-control" required>
+        </div>
+        <div class="form-group">
+          <label for="pnl-subtitle">Section Highlight Subtitle</label>
+          <input type="text" id="pnl-subtitle" name="purenutrilock_subtitle" class="form-control" required>
+        </div>
+        <div class="form-group">
+          <label for="pnl-desc">Main Description Paragraph</label>
+          <textarea id="pnl-desc" name="purenutrilock_desc" class="form-control" rows="4" required></textarea>
+        </div>
+
+        <div class="form-group" style="margin-top: 1.5rem; border: 1px dashed var(--color-border); padding: 1.5rem; border-radius: 6px;">
+          <label for="pnl-img-file">Purenutrilock™ Technology Section Picture</label>
+          <input type="file" id="pnl-img-file" name="purenutrilock_image" class="form-control" accept="image/*">
+          <small style="color: var(--color-text-light); margin-top: 0.25rem; display: block;">Upload an image file to display in place of the old animated diagram.</small>
+          <div class="image-preview-container" style="margin-top: 1rem;">
+            <img id="pnl-img-preview" src="/uploads/purenutrilock.jpg" alt="Purenutrilock Picture Preview" style="max-height: 180px; border-radius: 6px; display: block; border: 1px solid var(--color-border); width: auto;">
+          </div>
+        </div>
+
+        <h3 class="card-title" style="margin-top: 2rem;">Feature Highlights (4 Points)</h3>
+        
+        <div class="grid-2">
+          <div class="card" style="padding: 1rem;">
+            <h4 style="margin-bottom: 0.75rem; color: var(--color-primary);">Feature Point 1</h4>
+            <div class="form-group">
+              <label for="pnl-f1-title">Feature 1 Title</label>
+              <input type="text" id="pnl-f1-title" name="purenutrilock_feat1_title" class="form-control" required>
+            </div>
+            <div class="form-group">
+              <label for="pnl-f1-desc">Feature 1 Description</label>
+              <input type="text" id="pnl-f1-desc" name="purenutrilock_feat1_desc" class="form-control" required>
+            </div>
+          </div>
+
+          <div class="card" style="padding: 1rem;">
+            <h4 style="margin-bottom: 0.75rem; color: var(--color-primary);">Feature Point 2</h4>
+            <div class="form-group">
+              <label for="pnl-f2-title">Feature 2 Title</label>
+              <input type="text" id="pnl-f2-title" name="purenutrilock_feat2_title" class="form-control" required>
+            </div>
+            <div class="form-group">
+              <label for="pnl-f2-desc">Feature 2 Description</label>
+              <input type="text" id="pnl-f2-desc" name="purenutrilock_feat2_desc" class="form-control" required>
+            </div>
+          </div>
+
+          <div class="card" style="padding: 1rem;">
+            <h4 style="margin-bottom: 0.75rem; color: var(--color-primary);">Feature Point 3</h4>
+            <div class="form-group">
+              <label for="pnl-f3-title">Feature 3 Title</label>
+              <input type="text" id="pnl-f3-title" name="purenutrilock_feat3_title" class="form-control" required>
+            </div>
+            <div class="form-group">
+              <label for="pnl-f3-desc">Feature 3 Description</label>
+              <input type="text" id="pnl-f3-desc" name="purenutrilock_feat3_desc" class="form-control" required>
+            </div>
+          </div>
+
+          <div class="card" style="padding: 1rem;">
+            <h4 style="margin-bottom: 0.75rem; color: var(--color-primary);">Feature Point 4</h4>
+            <div class="form-group">
+              <label for="pnl-f4-title">Feature 4 Title</label>
+              <input type="text" id="pnl-f4-title" name="purenutrilock_feat4_title" class="form-control" required>
+            </div>
+            <div class="form-group">
+              <label for="pnl-f4-desc">Feature 4 Description</label>
+              <input type="text" id="pnl-f4-desc" name="purenutrilock_feat4_desc" class="form-control" required>
+            </div>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="margin-top: 1rem;">Save Purenutrilock™ Settings</button>
+      </form>
+    </section>
+
+    <!-- -------------------------------------------------------------
+         Pane 3.2: Homepage Badges Bar Manager
+         ------------------------------------------------------------- -->
+    <section class="content-pane" id="pane-badges">
+      <h1>Homepage Badges Bar Manager</h1>
+      <p class="pane-desc">Upload badge icon pictures displayed directly beneath the Hero Slider.</p>
+
+      <form id="badges-form" class="card">
+        <div class="grid-2">
+          <!-- Badge 1 -->
+          <div class="card" style="padding: 1rem; border: 1px dashed var(--color-border);">
+            <h4 style="margin-bottom: 0.75rem; color: var(--color-primary);">Badge 1 Icon</h4>
+            <div class="form-group">
+              <label for="badge-img-file-1">Badge 1 Icon Picture</label>
+              <input type="file" id="badge-img-file-1" name="badge_image_1" class="form-control" accept="image/*">
+              <div class="image-preview-container" style="margin-top: 0.5rem;">
+                <img id="badge-img-preview-1" src="" alt="Badge 1 Preview" style="max-height: 50px; display: none; border-radius: 4px; border: 1px solid var(--color-border); padding: 4px; background-color: var(--color-primary-dark);">
+              </div>
+            </div>
+          </div>
+
+          <!-- Badge 2 -->
+          <div class="card" style="padding: 1rem; border: 1px dashed var(--color-border);">
+            <h4 style="margin-bottom: 0.75rem; color: var(--color-primary);">Badge 2 Icon</h4>
+            <div class="form-group">
+              <label for="badge-img-file-2">Badge 2 Icon Picture</label>
+              <input type="file" id="badge-img-file-2" name="badge_image_2" class="form-control" accept="image/*">
+              <div class="image-preview-container" style="margin-top: 0.5rem;">
+                <img id="badge-img-preview-2" src="" alt="Badge 2 Preview" style="max-height: 50px; display: none; border-radius: 4px; border: 1px solid var(--color-border); padding: 4px; background-color: var(--color-primary-dark);">
+              </div>
+            </div>
+          </div>
+
+          <!-- Badge 3 -->
+          <div class="card" style="padding: 1rem; border: 1px dashed var(--color-border);">
+            <h4 style="margin-bottom: 0.75rem; color: var(--color-primary);">Badge 3 Icon</h4>
+            <div class="form-group">
+              <label for="badge-img-file-3">Badge 3 Icon Picture</label>
+              <input type="file" id="badge-img-file-3" name="badge_image_3" class="form-control" accept="image/*">
+              <div class="image-preview-container" style="margin-top: 0.5rem;">
+                <img id="badge-img-preview-3" src="" alt="Badge 3 Preview" style="max-height: 50px; display: none; border-radius: 4px; border: 1px solid var(--color-border); padding: 4px; background-color: var(--color-primary-dark);">
+              </div>
+            </div>
+          </div>
+
+          <!-- Badge 4 -->
+          <div class="card" style="padding: 1rem; border: 1px dashed var(--color-border);">
+            <h4 style="margin-bottom: 0.75rem; color: var(--color-primary);">Badge 4 Icon</h4>
+            <div class="form-group">
+              <label for="badge-img-file-4">Badge 4 Icon Picture</label>
+              <input type="file" id="badge-img-file-4" name="badge_image_4" class="form-control" accept="image/*">
+              <div class="image-preview-container" style="margin-top: 0.5rem;">
+                <img id="badge-img-preview-4" src="" alt="Badge 4 Preview" style="max-height: 50px; display: none; border-radius: 4px; border: 1px solid var(--color-border); padding: 4px; background-color: var(--color-primary-dark);">
+              </div>
+            </div>
+          </div>
+
+          <!-- Badge 5 -->
+          <div class="card" style="padding: 1rem; border: 1px dashed var(--color-border);">
+            <h4 style="margin-bottom: 0.75rem; color: var(--color-primary);">Badge 5 Icon</h4>
+            <div class="form-group">
+              <label for="badge-img-file-5">Badge 5 Icon Picture</label>
+              <input type="file" id="badge-img-file-5" name="badge_image_5" class="form-control" accept="image/*">
+              <div class="image-preview-container" style="margin-top: 0.5rem;">
+                <img id="badge-img-preview-5" src="" alt="Badge 5 Preview" style="max-height: 50px; display: none; border-radius: 4px; border: 1px solid var(--color-border); padding: 4px; background-color: var(--color-primary-dark);">
+              </div>
+            </div>
+          </div>
+
+          <!-- Badge 6 -->
+          <div class="card" style="padding: 1rem; border: 1px dashed var(--color-border);">
+            <h4 style="margin-bottom: 0.75rem; color: var(--color-primary);">Badge 6 Icon</h4>
+            <div class="form-group">
+              <label for="badge-img-file-6">Badge 6 Icon Picture</label>
+              <input type="file" id="badge-img-file-6" name="badge_image_6" class="form-control" accept="image/*">
+              <div class="image-preview-container" style="margin-top: 0.5rem;">
+                <img id="badge-img-preview-6" src="" alt="Badge 6 Preview" style="max-height: 50px; display: none; border-radius: 4px; border: 1px solid var(--color-border); padding: 4px; background-color: var(--color-primary-dark);">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="margin-top: 1.5rem;">Save All Badges</button>
+      </form>
+    </section>
+
+    <!-- -------------------------------------------------------------
+         Pane 3.5: General Contact Details Manager
+         ------------------------------------------------------------- -->
+    <section class="content-pane" id="pane-contacts">
+      <h1>General Contact Details</h1>
+      <p class="pane-desc">Manage site-wide contact info, email addresses, phone numbers, WhatsApp, and social media handles.</p>
+      
+      <form class="card" id="contact-details-form">
+        <div class="grid-2">
+          <div class="form-group">
+            <label for="contact-phone">Contact Phone Number</label>
+            <input type="text" id="contact-phone" name="contact_phone" class="form-control" placeholder="e.g. +92 300 1234567" required>
+          </div>
+          <div class="form-group">
+            <label for="contact-whatsapp">WhatsApp Number (Digits only, starting with country code)</label>
+            <input type="text" id="contact-whatsapp" name="contact_whatsapp" class="form-control" placeholder="e.g. 923001234567" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="contact-email">Support / Contact Email Address</label>
+          <input type="email" id="contact-email" name="contact_email" class="form-control" placeholder="e.g. info@arikagro.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="contact-address">Office Physical Address</label>
+          <input type="text" id="contact-address" name="contact_address" class="form-control" placeholder="e.g. Plot 1, Sector X, Korangi Industrial Area, Karachi, Pakistan" required>
+        </div>
+
+        <div class="form-group" style="margin-top: 1.5rem; border: 1px dashed var(--color-border); padding: 1rem; border-radius: 6px;">
+          <label for="contact-logo-file">Website Logo (PNG/SVG format, recommended size 200x80px)</label>
+          <input type="file" id="contact-logo-file" name="site_logo" class="form-control" accept="image/*">
+          <div class="image-preview-container" style="margin-top: 1rem;">
+            <img id="contact-logo-preview" src="/images/logo.png" alt="Website Logo Preview" style="max-height: 50px; background-color: #0c331e; padding: 0.5rem; border-radius: 4px; display: block; border: 1px solid var(--color-border);">
+          </div>
+        </div>
+
+        <h3 class="card-title" style="margin-top: 2rem;">Social Media Links</h3>
+        <div class="grid-2">
+          <div class="form-group">
+            <label for="contact-facebook">Facebook URL</label>
+            <input type="text" id="contact-facebook" name="contact_facebook" class="form-control" placeholder="e.g. https://facebook.com/arikagro">
+          </div>
+          <div class="form-group">
+            <label for="contact-linkedin">LinkedIn URL</label>
+            <input type="text" id="contact-linkedin" name="contact_linkedin" class="form-control" placeholder="e.g. https://linkedin.com/company/arikagro">
+          </div>
+          <div class="form-group">
+            <label for="contact-instagram">Instagram URL</label>
+            <input type="text" id="contact-instagram" name="contact_instagram" class="form-control" placeholder="e.g. https://instagram.com/arikagro">
+          </div>
+          <div class="form-group">
+            <label for="contact-youtube">YouTube URL</label>
+            <input type="text" id="contact-youtube" name="contact_youtube" class="form-control" placeholder="e.g. https://youtube.com/c/arikagro">
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="margin-top: 1rem;">Save Contact Details</button>
+      </form>
+    </section>
+
+    <!-- -------------------------------------------------------------
+         Pane 4: Products & Categories Manager
+         ------------------------------------------------------------- -->
+    <section class="content-pane" id="pane-products">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+        <div>
+          <h1>Products & Categories Manager</h1>
+          <p class="pane-desc" style="margin-bottom: 0;">Add, update, or delete categories and products.</p>
+        </div>
+        <div style="display: flex; gap: 0.5rem;">
+          <button class="btn btn-secondary" id="btn-add-category">Manage Categories</button>
+          <button class="btn btn-primary" id="btn-add-product">Add Product Card</button>
+        </div>
+      </div>
+
+      <div class="item-list-grid" id="product-list-container">
+        <!-- Dyn list -->
+      </div>
+    </section>
+
+    <!-- -------------------------------------------------------------
+         Pane 5: Process Steps Timeline
+         ------------------------------------------------------------- -->
+    <section class="content-pane" id="pane-process">
+      <h1>Process Timeline Manager</h1>
+      <p class="pane-desc">Edit details of your "From Farm to Global Table" processing timeline.</p>
+      
+      <div class="card">
+        <div class="table-container">
+          <table>
+            <thead>
+              <tr>
+                <th>Step</th>
+                <th>Title</th>
+                <th>Description</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="process-steps-table">
+              <!-- Dyn rows -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- -------------------------------------------------------------
+         Pane 6: Certifications
+         ------------------------------------------------------------- -->
+    <section class="content-pane" id="pane-certs">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+        <div>
+          <h1>Certifications Manager</h1>
+          <p class="pane-desc" style="margin-bottom: 0;">Upload and manage food safety standard certifications.</p>
+        </div>
+        <button class="btn btn-primary" id="btn-add-cert">Add Certification</button>
+      </div>
+
+      <div class="grid-3" id="certs-list-container">
+        <!-- Dyn items -->
+      </div>
+    </section>
+
+    <!-- -------------------------------------------------------------
+         Pane 7: Media Library
+         ------------------------------------------------------------- -->
+    <section class="content-pane" id="pane-media">
+      <h1>Media Library File Manager</h1>
+      <p class="pane-desc">Upload files, view paths, and copy links directly to use in products/sliders.</p>
+
+      <!-- Instant upload section -->
+      <div class="card" style="padding: 1.5rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap;">
+        <div>
+          <h3 style="margin-bottom: 0.25rem; font-size: 1rem;">Upload Image File</h3>
+          <p style="font-size: 0.8rem; color: var(--color-text-light);">Select png, jpg, or jpeg image file.</p>
+        </div>
+        <form id="media-upload-form" style="display: flex; gap: 0.5rem; align-items: center;">
+          <input type="file" id="media-file-input" name="file" accept="image/*" class="form-control" style="width: auto;" required>
+          <button type="submit" class="btn btn-primary">Upload File</button>
+        </form>
+      </div>
+
+      <div class="media-grid" id="media-list-container">
+        <!-- Dyn media files -->
+      </div>
+    </section>
+
+    <!-- -------------------------------------------------------------
+         Pane 8: Quote & Inquiries Requests list
+         ------------------------------------------------------------- -->
+    <section class="content-pane" id="pane-inquiries">
+      <h1>Quote & Inquiries Inbox</h1>
+      <p class="pane-desc">Manage submitted inquiries from contact forms and quote templates.</p>
+
+      <div class="card">
+        <div class="table-container">
+          <table>
+            <thead>
+              <tr>
+                <th>Date</th>
+                <th>Sender Details</th>
+                <th>Message Content</th>
+                <th>Type</th>
+                <th>Status</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="inquiries-list-table">
+              <!-- Dyn rows -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- -------------------------------------------------------------
+         Pane 9: Change Password Panel
+         ------------------------------------------------------------- -->
+    <section class="content-pane" id="pane-settings">
+      <h1>Change Admin Password</h1>
+      <p class="pane-desc">Ensure the security of the CMS panel by updating credentials regularly.</p>
+
+      <form id="change-password-form" class="card" style="max-width: 450px;">
+        <div class="form-group">
+          <label for="current-password">Current Password</label>
+          <input type="password" id="current-password" name="currentPassword" class="form-control" required autocomplete="current-password">
+        </div>
+        <div class="form-group">
+          <label for="new-password">New Password</label>
+          <input type="password" id="new-password" name="newPassword" class="form-control" required autocomplete="new-password">
+        </div>
+        <button type="submit" class="btn btn-primary">Update Password</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- -------------------------------------------------------------
+       Slide Modals (Create / Edit)
+       ------------------------------------------------------------- -->
+  <div class="admin-modal" id="modal-slide">
+    <div class="admin-modal-content">
+      <h2 class="modal-title" id="slide-modal-title-text">Add Slide</h2>
+      <form id="slide-form">
+        <input type="hidden" id="slide-id" name="id">
+        <div class="form-group">
+          <label for="slide-badge">Badge (e.g. PURENUTRILOCK™)</label>
+          <input type="text" id="slide-badge" name="badge" class="form-control" required>
+        </div>
+        <div class="form-group">
+          <label for="slide-title">Title</label>
+          <input type="text" id="slide-title" name="title" class="form-control" required>
+        </div>
+        <div class="form-group">
+          <label for="slide-subtitle">Subtitle / Paragraph Description</label>
+          <textarea id="slide-subtitle" name="subtitle" class="form-control" rows="3" required></textarea>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="slide-btn1-txt">Button 1 Label</label>
+            <input type="text" id="slide-btn1-txt" name="button_text_1" class="form-control">
+          </div>
+          <div class="form-group">
+            <label for="slide-btn1-lnk">Button 1 Link</label>
+            <input type="text" id="slide-btn1-lnk" name="button_link_1" class="form-control">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="slide-btn2-txt">Button 2 Label</label>
+            <input type="text" id="slide-btn2-txt" name="button_text_2" class="form-control">
+          </div>
+          <div class="form-group">
+            <label for="slide-btn2-lnk">Button 2 Link</label>
+            <input type="text" id="slide-btn2-lnk" name="button_link_2" class="form-control">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="slide-image">Background Slide Image</label>
+          <input type="file" id="slide-image" name="image" accept="image/*" class="form-control">
+          <small style="color: var(--color-text-light); margin-top: 0.25rem; display: block;">Leave blank to retain current image in edit mode.</small>
+        </div>
+        <div class="form-group">
+          <label for="slide-sort">Sort Order Number</label>
+          <input type="number" id="slide-sort" name="sort_order" class="form-control" value="0" required>
+        </div>
+        
+        <div class="modal-actions">
+          <button type="button" class="btn btn-secondary close-admin-modal">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save Slide Banner</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- -------------------------------------------------------------
+       Product Modal (Create / Edit)
+       ------------------------------------------------------------- -->
+  <div class="admin-modal" id="modal-product">
+    <div class="admin-modal-content" style="max-width: 650px;">
+      <h2 class="modal-title" id="product-modal-title-text">Add Product Card</h2>
+      <form id="product-form">
+        <input type="hidden" id="product-id" name="id">
+        
+        <div class="form-row">
+          <div class="form-group">
+            <label for="product-category">Category *</label>
+            <select id="product-category" name="category_id" class="form-control" required>
+              <!-- Dyn populated categories -->
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="product-title">Product Name *</label>
+            <input type="text" id="product-title" name="title" class="form-control" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="product-desc">Short Description *</label>
+          <textarea id="product-desc" name="description" class="form-control" rows="3" required></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="product-specs">Chemical / Physical Specifications (JSON Format) *</label>
+          <textarea id="product-specs" name="specifications" class="form-control" rows="4" placeholder='{"Moisture": "< 5.0%", "Total Ash": "< 4.5%"}' required></textarea>
+          <small style="color: var(--color-text-light); display: block; margin-top: 0.25rem;">Must be valid JSON formatting string: e.g. {"Key": "Value"}</small>
+        </div>
+
+        <div class="form-group">
+          <label for="product-images">Product Image Uploads (Multi-select up to 5)</label>
+          <input type="file" id="product-images" name="images" accept="image/*" class="form-control" multiple>
+          <small style="color: var(--color-text-light); display: block; margin-top: 0.25rem;">Leave empty in edit mode to keep existing images.</small>
+          <div id="product-edit-existing-images-wrapper" style="margin-top: 0.5rem; display: none;">
+            <p style="font-size: 0.8rem; font-weight: 600; margin-bottom: 0.25rem;">Retain Current Images:</p>
+            <div id="product-edit-images-list" style="display: flex; gap: 0.5rem; flex-wrap: wrap;"></div>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="product-featured" style="display: inline-flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+            <input type="checkbox" id="product-featured" name="is_featured" value="1" style="width: 18px; height: 18px;">
+            <span>Display as featured (Best Seller badge on card)</span>
+          </label>
+        </div>
+
+        <div class="modal-actions">
+          <button type="button" class="btn btn-secondary close-admin-modal">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save Product Card</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- -------------------------------------------------------------
+       Category Management Modal
+       ------------------------------------------------------------- -->
+  <div class="admin-modal" id="modal-category">
+    <div class="admin-modal-content" style="max-width: 450px;">
+      <h2 class="modal-title">Manage Product Categories</h2>
+      
+      <form id="category-add-form" style="margin-bottom: 1.5rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--color-border);">
+        <div class="form-group">
+          <label for="category-name">Create New Category Name *</label>
+          <div style="display: flex; gap: 0.5rem;">
+            <input type="text" id="category-name" class="form-control" placeholder="e.g. Dried Berries" required>
+            <button type="submit" class="btn btn-primary">Add</button>
+          </div>
+        </div>
+      </form>
+
+      <h3>Existing Categories</h3>
+      <div style="max-height: 250px; overflow-y: auto; margin-top: 0.5rem;">
+        <table style="width: 100%;">
+          <thead>
+            <tr>
+              <th>Category Name</th>
+              <th style="width: 80px;">Action</th>
+            </tr>
+          </thead>
+          <tbody id="category-list-table">
+            <!-- Dynamic rows -->
+          </tbody>
+        </table>
+      </div>
+
+      <div class="modal-actions">
+        <button type="button" class="btn btn-secondary close-admin-modal" style="width: 100%;">Close Panel</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- -------------------------------------------------------------
+       Process Step Edit Modal
+       ------------------------------------------------------------- -->
+  <div class="admin-modal" id="modal-process">
+    <div class="admin-modal-content">
+      <h2 class="modal-title">Edit Process Step</h2>
+      <form id="process-form">
+        <input type="hidden" id="process-id" name="id">
+        <div class="form-group">
+          <label for="process-step-num-display">Step Number</label>
+          <input type="text" id="process-step-num-display" class="form-control" readonly>
+        </div>
+        <div class="form-group">
+          <label for="process-title">Step Title *</label>
+          <input type="text" id="process-title" name="title" class="form-control" required>
+        </div>
+        <div class="form-group">
+          <label for="process-desc">Step Description *</label>
+          <textarea id="process-desc" name="description" class="form-control" rows="4" required></textarea>
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-secondary close-admin-modal">Cancel</button>
+          <button type="submit" class="btn btn-primary">Update Step Details</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- -------------------------------------------------------------
+       Certification Add Modal
+       ------------------------------------------------------------- -->
+  <div class="admin-modal" id="modal-cert">
+    <div class="admin-modal-content" style="max-width: 450px;">
+      <h2 class="modal-title">Add Certification Badge</h2>
+      <form id="cert-form">
+        <div class="form-group">
+          <label for="cert-name">Standard Name *</label>
+          <input type="text" id="cert-name" name="name" class="form-control" placeholder="e.g. ISO 9001" required>
+        </div>
+        <div class="form-group">
+          <label for="cert-logo">Logo Image *</label>
+          <input type="file" id="cert-logo" name="logo" accept="image/*" class="form-control" required>
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-secondary close-admin-modal">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save Certification</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="/js/admin.js"></script>
+</body>
+</html>

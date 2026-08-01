@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <rect x="15" y="15" width="90" height="90" rx="10" ry="10" fill="#0F3822" stroke="#D4AF37" stroke-width="4"/>
+  <text x="60" y="55" font-family="'Inter', sans-serif" font-size="18" font-weight="bold" fill="#D4AF37" text-anchor="middle">GMP</text>
+  <text x="60" y="75" font-family="'Inter', sans-serif" font-size="9" font-weight="bold" fill="#FFFFFF" text-anchor="middle" letter-spacing="1">COMPLIANT</text>
+  <text x="60" y="88" font-family="'Inter', sans-serif" font-size="6" fill="#D4AF37" text-anchor="middle" letter-spacing="0.5">GOOD MANUFACTURING PRACTICE</text>
+</svg>
