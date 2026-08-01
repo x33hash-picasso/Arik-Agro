@@ -10,35 +10,49 @@ const { DatabaseSync } = require('node:sqlite');
 const app = express();
 const PORT = process.env.PORT || 3080;
 
-// Ensure uploads folder exists
-const uploadsDir = path.join(__dirname, 'public', 'uploads');
-if (!fs.existsSync(uploadsDir)) {
-  fs.mkdirSync(uploadsDir, { recursive: true });
-}
-
-// Ensure public static folders exist
-['css', 'js', 'images'].forEach(dir => {
-  const p = path.join(__dirname, 'public', dir);
-  if (!fs.existsSync(p)) {
-    fs.mkdirSync(p, { recursive: true });
+// Ensure uploads and static folders exist (safely handled on Vercel read-only filesystem)
+try {
+  const uploadsDir = path.join(__dirname, 'public', 'uploads');
+  if (!fs.existsSync(uploadsDir)) {
+    fs.mkdirSync(uploadsDir, { recursive: true });
   }
-});
 
-// Move user's Logo.png to public/images if it exists in root
-const rootLogo = path.join(__dirname, 'Logo.png');
-const targetLogo = path.join(__dirname, 'public', 'images', 'logo.png');
-if (fs.existsSync(rootLogo)) {
-  try {
+  ['css', 'js', 'images'].forEach(dir => {
+    const p = path.join(__dirname, 'public', dir);
+    if (!fs.existsSync(p)) {
+      fs.mkdirSync(p, { recursive: true });
+    }
+  });
+
+  const rootLogo = path.join(__dirname, 'Logo.png');
+  const targetLogo = path.join(__dirname, 'public', 'images', 'logo.png');
+  if (fs.existsSync(rootLogo) && !fs.existsSync(targetLogo)) {
     fs.copyFileSync(rootLogo, targetLogo);
-  } catch (e) {
-    console.warn("Could not copy logo, will rely on existing logo.png", e);
   }
+} catch (e) {
+  console.warn("Static directory initialization warning:", e.message);
 }
 
 // -------------------------------------------------------------
-// Database Setup & Initialization
+// Database Setup & Initialization (Vercel & Local compatible)
 // -------------------------------------------------------------
-const db = new DatabaseSync(path.join(__dirname, 'database.db'));
+const isVercel = !!process.env.VERCEL;
+let dbPath = path.join(__dirname, 'database.db');
+
+if (isVercel) {
+  const tmpDbPath = path.join('/tmp', 'database.db');
+  try {
+    if (!fs.existsSync(tmpDbPath) && fs.existsSync(dbPath)) {
+      fs.copyFileSync(dbPath, tmpDbPath);
+    }
+    dbPath = tmpDbPath;
+  } catch (err) {
+    console.warn("Vercel DB copy warning, using /tmp/database.db:", err.message);
+    dbPath = tmpDbPath;
+  }
+}
+
+const db = new DatabaseSync(dbPath);
 
 // Helper to hash passwords
 function hashPassword(password) {
@@ -890,6 +904,10 @@ app.use((req, res) => {
 });
 
 // Start Server
-app.listen(PORT, () => {
-  console.log(`Server running at http://localhost:${PORT}`);
-});
+if (require.main === module) {
+  app.listen(PORT, () => {
+    console.log(`Server running at http://localhost:${PORT}`);
+  });
+}
+
+module.exports = app;

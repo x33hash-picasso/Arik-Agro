@@ -1,8 +1,11 @@
 {
   "name": "arik-agro",
   "version": "1.0.0",
-  "description": "",
+  "description": "ARIK AGRO Pvt. Ltd. Web Application",
   "main": "server.js",
+  "engines": {
+    "node": ">=22.5.0"
+  },
   "scripts": {
     "start": "node server.js",
     "dev": "node --watch server.js",
